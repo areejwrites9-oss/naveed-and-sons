@@ -1,0 +1,7 @@
+.section-heading{display:flex;flex-direction:column;gap:12px;margin-bottom:36px;max-width:680px}
+.section-heading.is-center{text-align:center;margin-left:auto;margin-right:auto;align-items:center}
+.section-heading h2{font-size:clamp(30px,4vw,44px);line-height:1.12}
+.section-heading p{color:var(--text-soft);font-size:17px;line-height:1.65}
+.section-heading.on-light p{color:var(--text-muted)}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#7FB2FF}
+.on-light .eyebrow{color:var(--blue-dark)}

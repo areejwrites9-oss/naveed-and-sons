@@ -1,0 +1,77 @@
+.home-root {
+  position: relative;
+}
+
+.home-3d-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background: radial-gradient(900px 560px at 70% 25%, rgba(29, 79, 181, 0.28), transparent 65%),
+    var(--navy-950);
+}
+
+.scene-canvas-wrap {
+  width: 100%;
+  height: 100%;
+}
+
+.home-3d-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(7, 22, 58, 0.72) 0%,
+    rgba(7, 22, 58, 0.25) 48%,
+    rgba(7, 22, 58, 0.12) 100%
+  );
+}
+
+.home-foreground {
+  position: relative;
+  z-index: 2;
+}
+
+.home-root.is-3d .home-foreground {
+  pointer-events: none;
+}
+
+.home-root.is-3d .hero-panel,
+.home-root.is-3d .hero-orbit-controls,
+.home-root.is-3d .service-card,
+.home-root.is-3d .home-about-glass,
+.home-root.is-3d .featured-section-inner,
+.home-root.is-3d .clients-inner,
+.home-root.is-3d .cta-inner,
+.home-root.is-3d a,
+.home-root.is-3d button {
+  pointer-events: auto;
+}
+
+.home-about-band {
+  position: relative;
+}
+
+.home-about-glass {
+  border-radius: 14px;
+  padding-left: clamp(24px, 4vw, 56px);
+  padding-right: clamp(24px, 4vw, 56px);
+  box-shadow: 0 28px 65px rgba(3, 10, 28, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+}
+
+.home-root.is-3d .home-about-glass {
+  background: rgba(244, 247, 252, 0.92);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+@media (max-width: 820px) {
+  .home-3d-vignette {
+    background: linear-gradient(
+      180deg,
+      rgba(7, 22, 58, 0.45) 0%,
+      rgba(7, 22, 58, 0.65) 100%
+    );
+  }
+}

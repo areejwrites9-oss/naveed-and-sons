@@ -1,0 +1,5 @@
+.about-intro{display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.about-intro h2{font-size:clamp(30px,4vw,40px)}
+.about-intro-img{width:100%;height:270px;background:linear-gradient(135deg,#1B3E86,#5F85C8);overflow:hidden}
+.about-intro-img img{width:100%;height:100%;object-fit:cover}
+.about-intro p{color:var(--text-muted);line-height:1.75}

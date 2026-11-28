@@ -1,0 +1,20 @@
+.footer{background:var(--navy-950);border-top:1px solid var(--line)}
+.footer-grid{display:grid;grid-template-columns:1.3fr .7fr 1.2fr;gap:48px;padding-top:64px;padding-bottom:40px}
+.footer-brand{display:flex;align-items:center;gap:12px;font-weight:600;font-size:22px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+.footer-about p{color:var(--text-soft);max-width:340px;line-height:1.65}
+.footer h3{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#7FB2FF;margin-bottom:18px}
+.footer ul{display:flex;flex-direction:column;gap:12px}
+.footer li{display:flex;gap:12px;align-items:flex-start;color:var(--text-soft);font-size:15px}
+.footer li svg{flex:none;margin-top:2px;color:#7FB2FF}
+.footer a{text-decoration:none}
+.footer li a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid #1B3573;padding-top:20px;padding-bottom:28px;font-size:13px;color:#8FA6D6}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr;gap:36px}}
+
+.footer-social {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}

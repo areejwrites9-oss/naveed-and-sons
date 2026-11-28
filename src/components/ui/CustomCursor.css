@@ -1,0 +1,78 @@
+.has-custom-cursor body,
+.has-custom-cursor a,
+.has-custom-cursor button {
+  cursor: none;
+}
+
+.has-custom-cursor input,
+.has-custom-cursor textarea,
+.has-custom-cursor select,
+.has-custom-cursor iframe {
+  cursor: auto;
+}
+
+.custom-cursor {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  transition: opacity 0.2s ease;
+}
+
+.custom-cursor.mode-hidden {
+  opacity: 0;
+}
+
+.cursor-dot {
+  position: fixed;
+  top: -4px;
+  left: -4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px rgba(255, 200, 87, 0.8);
+  will-change: transform;
+  transition: transform 0.04s linear, opacity 0.2s;
+}
+
+.cursor-ring {
+  position: fixed;
+  top: -19px;
+  left: -19px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(201, 217, 245, 0.65);
+  display: grid;
+  place-items: center;
+  will-change: transform;
+  transition: width 0.22s var(--ease), height 0.22s var(--ease), top 0.22s var(--ease), left 0.22s var(--ease),
+    border-color 0.22s ease, background-color 0.22s ease;
+}
+
+.custom-cursor.mode-pointer .cursor-ring {
+  top: -26px;
+  left: -26px;
+  width: 52px;
+  height: 52px;
+  border-color: var(--accent);
+  background: rgba(255, 200, 87, 0.1);
+}
+
+.custom-cursor.mode-drag .cursor-ring {
+  top: -28px;
+  left: -28px;
+  width: 56px;
+  height: 56px;
+  border-color: var(--accent);
+  background: rgba(42, 111, 219, 0.22);
+  backdrop-filter: blur(4px);
+}
+
+.cursor-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}

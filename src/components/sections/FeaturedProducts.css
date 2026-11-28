@@ -1,0 +1,199 @@
+.featured-section-inner {
+  position: relative;
+}
+
+.featured-stage {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 28px;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 28px;
+  background: rgba(10, 31, 77, 0.62);
+  border: 1px solid rgba(90, 130, 207, 0.36);
+}
+
+.featured-stage-canvas {
+  position: relative;
+  min-height: 340px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(90, 130, 207, 0.28);
+  background: radial-gradient(circle at 50% 45%, rgba(42, 111, 219, 0.25), #07163A 80%);
+}
+
+.product-stage-3d {
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  position: relative;
+}
+
+.stage-hint {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  pointer-events: none;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(7, 22, 58, 0.72);
+  border: 1px solid rgba(90, 130, 207, 0.3);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-soft);
+}
+
+.stage-loading {
+  height: 340px;
+  display: grid;
+  place-items: center;
+  color: var(--text-soft);
+  font-size: 14px;
+}
+
+.featured-stage-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 12px 14px;
+}
+
+.featured-stage-info .eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.featured-stage-info h3 {
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.15;
+}
+
+.featured-stage-info p {
+  color: var(--text-soft);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.stage-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 6px;
+}
+
+.stage-pill {
+  border: 1px solid var(--line);
+  background: rgba(15, 44, 105, 0.55);
+  color: var(--text-soft);
+  padding: 8px 13px;
+  border-radius: 999px;
+  font: 500 13px/1 var(--font-body);
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.stage-pill:hover {
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.stage-pill.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--navy-950);
+  font-weight: 600;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.featured-card {
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(15, 44, 105, 0.54);
+  border: 1px solid rgba(90, 130, 207, 0.35);
+  transition: transform 0.3s var(--ease), border-color 0.3s, box-shadow 0.3s;
+}
+
+.featured-card:hover,
+.featured-card.is-selected {
+  border-color: var(--accent);
+  box-shadow: 0 22px 46px rgba(3, 10, 28, 0.5);
+}
+
+.featured-card-link {
+  display: block;
+  text-decoration: none;
+}
+
+.featured-img {
+  height: 210px;
+  background: linear-gradient(135deg, #2D4E8F, #6E8FC9);
+  overflow: hidden;
+}
+
+.featured-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+
+.featured-card:hover .featured-img img {
+  transform: scale(1.06);
+}
+
+.featured-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px 24px;
+}
+
+.featured-tag {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.featured-body h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.featured-body svg {
+  color: var(--accent);
+  transition: transform 0.25s;
+}
+
+.featured-card:hover .featured-body svg {
+  transform: translateX(4px);
+}
+
+@media (max-width: 960px) {
+  .featured-stage {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-stage-canvas,
+  .product-stage-3d {
+    min-height: 270px;
+  }
+
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
